@@ -2,7 +2,7 @@
 
 A dark, editorial concept site for a French tattoo studio in Nancy, with a full-bleed hero slider, staggered gallery and FAQ accordion.
 
-**Live:** pending — this site deploys to `tattoo-studio-website-zyberlane` on Vercel. This line will carry the URL as soon as it answers.
+**Live:** https://tattoo-studio-website-zyberlane.vercel.app
 
 ![Desktop hero](screenshots/desktop-hero.png)
 
